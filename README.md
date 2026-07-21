@@ -24,7 +24,7 @@ A Todo List application developed with React, React Hooks, and Material UI. The 
 Clone the repository: 
 
 ```bash
-git clone https://github.com/your-username/react-todo-app.git
+git clone https://github.com/ArditCode/react-todo-app.git
 ```
 
 Navigate to the project folder:
